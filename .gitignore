@@ -1,0 +1,10 @@
+# made by the programs on each computer
+code/hand_settings.json
+code/hand_landmarker.task
+__pycache__/
+*.pyc
+*.blend1
+*.blend2
+
+# Claude Code's own settings
+.claude/
